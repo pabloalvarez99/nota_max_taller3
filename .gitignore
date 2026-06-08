@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Temporales de office / OS
+~$*
+Thumbs.db
+.DS_Store
+*.tmp
